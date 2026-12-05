@@ -4,17 +4,24 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sidepocket privacy policy</title>
-<meta name="description" content="Sidepocket privacy policy: everything stays on your device, encrypted. No account, no server, no tracking, no data collection.">
+<meta name="description" content="Sidepocket keeps everything on your device, encrypted. No account, no server, no tracking and no data collection.">
+<link rel="canonical" href="https://deven19.github.io/sidepocket/privacy.html">
+<meta property="og:type" content="website">
 <meta property="og:title" content="Sidepocket privacy policy">
-<meta property="og:description" content="Sidepocket privacy policy: everything stays on your device, encrypted. No account, no server, no tracking, no data collection.">
+<meta property="og:description" content="Sidepocket keeps everything on your device, encrypted. No account, no server, no tracking and no data collection.">
 <meta property="og:image" content="https://deven19.github.io/sidepocket/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><a class="brand" href="index.html"><img src="logo.svg" alt="">Sidepocket</a><nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a></nav></header>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="logo.svg" alt="">Sidepocket</a>
+<nav><a href="index.html#features">Features</a><a href="index.html#use-cases">Use cases</a><a href="support.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a></nav>
+<a class="btn primary" href="https://chromewebstore.google.com/search/Sidepocket">Add to Chrome</a>
+</div></header>
 <main>
+<div class="page"><div class="wrap narrow">
 <h1>Sidepocket privacy policy</h1>
 <p><em>Last updated: 5 December 2026. Applies to Sidepocket 2.0 and later (formerly ClickIT).</em></p>
 <p><strong>Short version:</strong> Sidepocket keeps everything on your computer, encrypted. It has no account and no server, and it collects nothing. It can't send your data anywhere.</p>
@@ -34,12 +41,23 @@
 <strong>Chrome sync</strong> carries one flag: whether you keep Pro features free for good, with the version and date it was granted. It never carries your content.
 </li><li>
 <strong>ClickIT 1.0 data</strong> stays where 1.0 kept it after the update, as a backup you can download from Dashboard → Backup &amp; data.
+</li><li>
+<strong>Version 2.1 adds:</strong>
+<ul><li>
+<strong>Form-fill profiles,</strong> Batch Runner rows and the fields remembered per site. They are encrypted like your other content.
+</li><li>
+<strong>Text read from screenshots.</strong> It is stored in the card, encrypted.
+</li></ul>
 </li></ul>
 <h2>What Sidepocket reads</h2>
 <ul><li>
 <strong>A page you act on.</strong> It reads a page only when you act: a keyboard shortcut, right-click, or a panel button such as Save this tab or a capture. Then it reads only what that action needs: the selection, the page's title and address, or a screenshot.
 </li><li>
 <strong>Slash insert.</strong> On sites you turn on for slash insert, a small script watches for you to type the trigger (<code>/</code> or <code>;</code>) in a text box. It never runs in password or payment-card fields.
+</li><li>
+<strong>Form fill and the Batch Runner (2.1).</strong> When you ask for a fill, the page gets only that fill's values. Sidepocket never fills password, payment-card or one-time-code fields, and never submits a form.
+</li><li>
+<strong>Text in screenshots (2.1).</strong> Extract text reads a screenshot with an OCR engine that ships inside the extension and runs on this device. Nothing is downloaded and nothing is sent.
 </li><li>
 <strong>Optional permissions,</strong> requested only when you turn on the feature, with an explanation first:
 <ul><li>
@@ -72,7 +90,11 @@ Sidepocket has no copy of your data, so it can't recover a forgotten passcode. Y
 </li></ul>
 <h2>Contact</h2>
 <p>Questions or problems: see the <a href="support.html">support page</a>, or open an issue at <a href="https://github.com/Deven19/sidepocket/issues">github.com/Deven19/sidepocket/issues</a>. Changes to this policy are listed in the release notes and dated above.</p>
+</div></div>
 </main>
-<footer><span>Sidepocket. Formerly ClickIT. 100% local, no account.</span><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="https://github.com/Deven19/sidepocket/issues">Report an issue</a></footer>
+<footer><div class="wrap">
+<span>Sidepocket, formerly ClickIT. Free, private, 100% local.</span>
+<nav><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="https://github.com/Deven19/sidepocket/issues">Report an issue</a></nav>
+</div></footer>
 </body>
 </html>

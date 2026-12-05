@@ -4,54 +4,81 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sidepocket support: help, FAQ and bug reports</title>
-<meta name="description" content="Get help with Sidepocket for Chrome: shortcuts, slash insert, backups, passcode recovery, the ClickIT upgrade, and how to report a bug or request a feature.">
+<meta name="description" content="Help with Sidepocket for Chrome: shortcuts, form fill, slash insert, screenshots, backups, passcode recovery and the ClickIT upgrade, and how to report a bug.">
+<link rel="canonical" href="https://deven19.github.io/sidepocket/support.html">
+<meta property="og:type" content="website">
 <meta property="og:title" content="Sidepocket support: help, FAQ and bug reports">
-<meta property="og:description" content="Get help with Sidepocket for Chrome: shortcuts, slash insert, backups, passcode recovery, the ClickIT upgrade, and how to report a bug or request a feature.">
+<meta property="og:description" content="Help with Sidepocket for Chrome: shortcuts, form fill, slash insert, screenshots, backups, passcode recovery and the ClickIT upgrade, and how to report a bug.">
 <meta property="og:image" content="https://deven19.github.io/sidepocket/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="logo.svg" type="image/svg+xml">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
-<header><a class="brand" href="index.html"><img src="logo.svg" alt="">Sidepocket</a><nav><a href="index.html">Home</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav></header>
+<header class="top"><div class="wrap">
+<a class="brand" href="index.html"><img src="logo.svg" alt="">Sidepocket</a>
+<nav><a href="index.html#features">Features</a><a href="index.html#use-cases">Use cases</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav>
+<a class="btn primary" href="https://chromewebstore.google.com/search/Sidepocket">Add to Chrome</a>
+</div></header>
 <main>
+<div class="page"><div class="wrap narrow">
 <h1>Support</h1>
-<p class="lead">Answers to common questions, and how to report a problem. Sidepocket has no account and keeps no copy of your data, so the answer is almost always on your own computer.</p>
+<p class="lead">Answers to common questions, and how to report a problem. Sidepocket has no account and keeps no copy of your data, so almost everything can be fixed on your own computer.</p>
+<div class="toc"><a href="#report">Report a problem</a><a href="#start">Getting started</a><a href="#fill">Form fill</a><a href="#templates">Templates</a><a href="#captures">Screenshots and video</a><a href="#data">Backup and privacy</a><a href="#new">What's new</a></div>
 
-<h2>Report a bug or request a feature</h2>
-<div class="card">
-<p>Open an issue on GitHub: <a href="https://github.com/Deven19/sidepocket/issues/new/choose"><strong>Report an issue</strong></a>. Please include:</p>
+<h2 id="report">Report a bug or request a feature</h2>
+<div class="note accent">
+<p style="margin-top:0">Open an issue on GitHub: <a href="https://github.com/Deven19/sidepocket/issues/new/choose"><strong>Report an issue</strong></a>. Please include:</p>
 <ul>
 <li>Your Sidepocket version (Dashboard → Plan &amp; about) and Chrome version (<code>chrome://version</code>).</li>
 <li>What you did, what you expected, and what happened instead.</li>
-<li>The site, if the problem is with a capture or slash insert.</li>
+<li>The site, if the problem is with a capture, slash insert or form fill.</li>
 </ul>
-<p class="muted">Issues are public. Never paste your saved content, passcode, recovery key or personal details. A screenshot with private parts covered is fine.</p>
-<p>You can also leave a message on the <a href="https://chromewebstore.google.com/search/Sidepocket">Chrome Web Store page</a> under Support.</p>
+<p>Issues are public. Never paste your saved content, passcode, recovery key or personal details. A screenshot with private parts covered is fine.</p>
 </div>
 
-<h2>Getting started</h2>
-<details><summary>How do I open Sidepocket?</summary><p>Click the Sidepocket icon in the toolbar, or press <kbd>Alt</kbd>+<kbd>K</kbd>. Pin it from the puzzle-piece menu to keep it visible.</p></details>
-<details><summary>What are the keyboard shortcuts?</summary><p><kbd>Alt</kbd>+<kbd>K</kbd> open the panel · <kbd>Alt</kbd>+<kbd>S</kbd> clip the selection · <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> capture a video frame · <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> snip a region · <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>K</kbd> search. Change them at <code>chrome://extensions/shortcuts</code>. If a shortcut does nothing, another extension may be using it; set a new one there.</p></details>
+<div class="faq">
+<h2 id="start">Getting started</h2>
+<details><summary>How do I open Sidepocket?</summary><p>Click the Sidepocket icon in the toolbar, or press <kbd>Alt</kbd>+<kbd>K</kbd>. Pin it from the puzzle-piece menu to keep it in view.</p></details>
+<details><summary>What are the keyboard shortcuts?</summary><ul><li><kbd>Alt</kbd>+<kbd>K</kbd> opens the side panel</li><li><kbd>Alt</kbd>+<kbd>S</kbd> clips the selection</li><li><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> captures a video frame</li><li><kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> snips a region</li><li><kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>K</kbd> searches</li></ul><p>Change them, or add ones for Save page and Fill this form, at <code>chrome://extensions/shortcuts</code>. If a shortcut does nothing, another extension may be using it.</p></details>
 <details><summary>Where do my captures go?</summary><p>Into the Space shown in the panel (“Saving to …”), inside the folder you have open. Pause sends new captures to the Inbox instead.</p></details>
 <details><summary>How do I make a shopping list?</summary><p>Create a Space such as “New laptop”. On each product page, use Save this tab (or right-click → Save to Sidepocket), clip the price or specs with <kbd>Alt</kbd>+<kbd>S</kbd>, or snip the product photo. Tag items <code>#buy</code> or <code>#maybe</code>, and reopen your shortlist as a tab group when you are ready.</p></details>
 
-<h2>Templates and slash insert</h2>
-<details><summary>How does slash insert work?</summary><p>Give a template a trigger, such as <code>fu</code>. Turn on slash insert for a site in Dashboard → Slash sites (Chrome asks for access to that site only). Then type <code>/fu</code> in a text box there and pick the template. If a site uses <code>/</code> itself, switch that site's trigger to <code>;</code>.</p></details>
-<details><summary>Slash insert doesn't appear on a site</summary><p>Check that the site is turned on in Slash sites and that Chrome still has access (the puzzle-piece menu → Sidepocket). Reload the tab after turning it on. For privacy it never runs in password or payment-card fields.</p></details>
-<details><summary>Can I copy my research into ChatGPT, Claude or Gemini?</summary><p>Yes. In the panel, choose Copy all as AI context. You get tidy Markdown with numbered sources, ready to paste.</p></details>
+<h2 id="fill">Form fill</h2>
+<details><summary>How do I set up form fill?</summary><p>Open Form fill (panel → More, or the dashboard) and choose New profile. Pick one of the 15 templates, such as Shipping address or Job application, fill in your answers and save. Remove any field you do not need, or add standard and custom fields from “Add a field”.</p></details>
+<details><summary>How do I fill a form?</summary><p>Right-click the form and choose “Fill this form with…”, which works on any site without extra access. You can also give “Fill this form” a shortcut, or use Fill this page in the panel on sites you turned on in Slash sites.</p></details>
+<details><summary>Some fields were not filled</summary><p>Sidepocket fills only the fields it is confident about and outlines the rest for you. Fill them yourself and choose “Remember my fixes”: next time, that site is filled the way you corrected it. A custom field whose label matches the form’s wording also helps.</p></details>
+<details><summary>Is form fill safe?</summary><p>It never fills password, payment-card or one-time-code fields, and it never submits a form. Undo puts every field back. Profiles are encrypted like the rest of your data.</p></details>
+<details><summary>Can I fill the same form many times?</summary><p>Yes, with the Batch Runner. Save your rows as a CSV, load it in Form fill, map the columns to the form, then fill row by row. You still submit each one yourself, and a status table can be exported when you finish.</p></details>
 
-<h2>Screenshots and video</h2>
-<details><summary>A capture says it can't access the page</summary><p>Chrome doesn't let extensions capture its own pages (<code>chrome://</code>, the Web Store, the new tab page) or PDFs in the built-in viewer. Try on a regular web page. Capturing from the panel button asks once for site access; shortcuts and right-click don't need it.</p></details>
-<details><summary>Video frame capture includes the page around the video</summary><p>Some streaming sites protect their video (DRM or cross-site video), so the frame can't be read directly. Sidepocket then captures the visible area cropped to the player instead. YouTube and most HTML5 players give a clean frame.</p></details>
+<h2 id="templates">Templates and slash insert</h2>
+<details><summary>How does slash insert work?</summary><p>Give a template a trigger, such as <code>fu</code>. Turn on slash insert for a site in Dashboard → Slash sites (Chrome asks for access to that site only). Then type <code>/fu</code> in a text box there and pick the template. If a site uses <code>/</code> itself, switch that site to <code>;</code>.</p></details>
+<details><summary>Slash insert does not appear on a site</summary><p>Check that the site is turned on in Slash sites and that Chrome still has access (puzzle-piece menu → Sidepocket), then reload the tab. For privacy it never runs in password or payment-card fields.</p></details>
+<details><summary>How do I give an AI assistant my research?</summary><p>In the panel, choose Copy all as AI context. You get tidy Markdown with numbered sources, ready to paste into any chat.</p></details>
 
-<h2>Backup, privacy and security</h2>
-<details><summary>Is my data synced to the cloud?</summary><p>No. Everything is stored and encrypted on this computer only. To move to another computer, use Dashboard → Backup &amp; data → Back up now, then Import on the other side.</p></details>
-<details><summary>I forgot my passcode</summary><p>Use your recovery key on the lock screen. Without the passcode or the recovery key no one, including us, can decrypt the data. That is what keeps it private.</p></details>
-<details><summary>Will uninstalling delete my data?</summary><p>Yes. Chrome removes the extension's local data when it is uninstalled. Make a backup first.</p></details>
+<h2 id="captures">Screenshots and video</h2>
+<details><summary>A capture says it cannot access the page</summary><p>Chrome does not let extensions capture its own pages (<code>chrome://</code>, the Web Store, the new tab page) or PDFs in the built-in viewer. Try on a regular web page. Capturing from the panel button asks once for site access; shortcuts and the right-click menu do not need it.</p></details>
+<details><summary>The video frame includes the page around the video</summary><p>Some streaming sites protect their video, so the frame cannot be read directly. Sidepocket then captures the visible area cropped to the player. YouTube and most HTML5 players give a clean frame.</p></details>
+<details><summary>How do I get the text out of a screenshot?</summary><p>Open the screenshot full size and choose Extract text, or use it from the card’s editor. Recognition runs on your computer and nothing is uploaded. It works best on clear, horizontal text in English.</p></details>
+
+<h2 id="data">Backup, privacy and security</h2>
+<details><summary>Is my data synced to the cloud?</summary><p>No. Everything is stored and encrypted on this computer only. To move it, use Dashboard → Backup &amp; data → Back up now, then Import on the other computer.</p></details>
+<details><summary>I forgot my passcode</summary><p>Use your recovery key on the lock screen. Without the passcode or the recovery key nobody, including us, can decrypt the data. That is what keeps it private.</p></details>
+<details><summary>Will uninstalling delete my data?</summary><p>Yes. Chrome removes the extension’s data when it is uninstalled. Make a backup first.</p></details>
 <details><summary>I used ClickIT. Where did my items go?</summary><p>They were moved into Spaces automatically on update. A raw copy of your 1.x data is kept and can be downloaded from Dashboard → Backup &amp; data.</p></details>
-<p class="muted">Read the full <a href="privacy.html">privacy policy</a>.</p>
+</div>
+
+<h2 id="new">What's new</h2>
+<h3>2.1</h3>
+<ul><li>Form fill: profiles from 15 ready-made templates, filled from the right-click menu, a shortcut or the panel. Add or remove any field.</li><li>Batch Runner: fill a form once per row of a CSV.</li><li>Extract text from screenshots, on your device.</li></ul>
+<h3>2.0</h3>
+<ul><li>ClickIT becomes Sidepocket: Spaces and folders, clips with jump-back links, tab groups, screenshots and video frames.</li><li>Templates with blanks, slash insert, Copy as AI context.</li><li>The dashboard, instant search, export to JSON, Markdown and CSV.</li><li>AES-256 encryption with an optional passcode.</li></ul>
+<p>Read the full <a href="privacy.html">privacy policy</a>.</p>
+</div></div>
 </main>
-<footer><span>Sidepocket. Formerly ClickIT. 100% local, no account.</span><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="https://github.com/Deven19/sidepocket/issues">Report an issue</a></footer>
+<footer><div class="wrap">
+<span>Sidepocket, formerly ClickIT. Free, private, 100% local.</span>
+<nav><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="https://github.com/Deven19/sidepocket/issues">Report an issue</a></nav>
+</div></footer>
 </body>
 </html>

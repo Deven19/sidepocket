@@ -1,12 +1,14 @@
 # Sidepocket: website, support and privacy pages
 
-Static pages for the Chrome Web Store links. No build step, no scripts, no trackers, no external requests (fonts are bundled).
+Static pages for the Chrome Web Store links: no scripts, no trackers, no external requests (fonts are bundled).
+
+In the extension's repo the pages are generated: `npm run store-assets` makes the pictures in `img/`, then `npm run site` writes the three HTML files (the privacy page from `docs/PRIVACY.md`). Edit `scripts/site.mjs`, not the HTML.
 
 | Page | Store field |
 |---|---|
 | `index.html` | Official URL / Homepage |
 | `support.html` | Support URL |
-| `privacy.html` | Privacy policy URL (generated from `docs/PRIVACY.md`; regenerate after editing that file) |
+| `privacy.html` | Privacy policy URL |
 
 ## Publishing (public repo + GitHub Pages)
 
