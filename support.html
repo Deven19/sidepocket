@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sidepocket support: help, FAQ and bug reports</title>
+<meta name="description" content="Get help with Sidepocket for Chrome: shortcuts, slash insert, backups, passcode recovery, the ClickIT upgrade, and how to report a bug or request a feature.">
+<meta property="og:title" content="Sidepocket support: help, FAQ and bug reports">
+<meta property="og:description" content="Get help with Sidepocket for Chrome: shortcuts, slash insert, backups, passcode recovery, the ClickIT upgrade, and how to report a bug or request a feature.">
+<meta property="og:image" content="https://deven19.github.io/sidepocket/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html"><img src="logo.svg" alt="">Sidepocket</a><nav><a href="index.html">Home</a><a href="support.html" aria-current="page">Support</a><a href="privacy.html">Privacy</a></nav></header>
+<main>
+<h1>Support</h1>
+<p class="lead">Answers to common questions, and how to report a problem. Sidepocket has no account and keeps no copy of your data, so the answer is almost always on your own computer.</p>
+
+<h2>Report a bug or request a feature</h2>
+<div class="card">
+<p>Open an issue on GitHub: <a href="https://github.com/Deven19/sidepocket/issues/new/choose"><strong>Report an issue</strong></a>. Please include:</p>
+<ul>
+<li>Your Sidepocket version (Dashboard → Plan &amp; about) and Chrome version (<code>chrome://version</code>).</li>
+<li>What you did, what you expected, and what happened instead.</li>
+<li>The site, if the problem is with a capture or slash insert.</li>
+</ul>
+<p class="muted">Issues are public. Never paste your saved content, passcode, recovery key or personal details. A screenshot with private parts covered is fine.</p>
+<p>You can also leave a message on the <a href="https://chromewebstore.google.com/search/Sidepocket">Chrome Web Store page</a> under Support.</p>
+</div>
+
+<h2>Getting started</h2>
+<details><summary>How do I open Sidepocket?</summary><p>Click the Sidepocket icon in the toolbar, or press <kbd>Alt</kbd>+<kbd>K</kbd>. Pin it from the puzzle-piece menu to keep it visible.</p></details>
+<details><summary>What are the keyboard shortcuts?</summary><p><kbd>Alt</kbd>+<kbd>K</kbd> open the panel · <kbd>Alt</kbd>+<kbd>S</kbd> clip the selection · <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> capture a video frame · <kbd>Alt</kbd>+<kbd>Shift</kbd>+<kbd>X</kbd> snip a region · <kbd>Ctrl</kbd>/<kbd>⌘</kbd>+<kbd>K</kbd> search. Change them at <code>chrome://extensions/shortcuts</code>. If a shortcut does nothing, another extension may be using it; set a new one there.</p></details>
+<details><summary>Where do my captures go?</summary><p>Into the Space shown in the panel (“Saving to …”), inside the folder you have open. Pause sends new captures to the Inbox instead.</p></details>
+<details><summary>How do I make a shopping list?</summary><p>Create a Space such as “New laptop”. On each product page, use Save this tab (or right-click → Save to Sidepocket), clip the price or specs with <kbd>Alt</kbd>+<kbd>S</kbd>, or snip the product photo. Tag items <code>#buy</code> or <code>#maybe</code>, and reopen your shortlist as a tab group when you are ready.</p></details>
+
+<h2>Templates and slash insert</h2>
+<details><summary>How does slash insert work?</summary><p>Give a template a trigger, such as <code>fu</code>. Turn on slash insert for a site in Dashboard → Slash sites (Chrome asks for access to that site only). Then type <code>/fu</code> in a text box there and pick the template. If a site uses <code>/</code> itself, switch that site's trigger to <code>;</code>.</p></details>
+<details><summary>Slash insert doesn't appear on a site</summary><p>Check that the site is turned on in Slash sites and that Chrome still has access (the puzzle-piece menu → Sidepocket). Reload the tab after turning it on. For privacy it never runs in password or payment-card fields.</p></details>
+<details><summary>Can I copy my research into ChatGPT, Claude or Gemini?</summary><p>Yes. In the panel, choose Copy all as AI context. You get tidy Markdown with numbered sources, ready to paste.</p></details>
+
+<h2>Screenshots and video</h2>
+<details><summary>A capture says it can't access the page</summary><p>Chrome doesn't let extensions capture its own pages (<code>chrome://</code>, the Web Store, the new tab page) or PDFs in the built-in viewer. Try on a regular web page. Capturing from the panel button asks once for site access; shortcuts and right-click don't need it.</p></details>
+<details><summary>Video frame capture includes the page around the video</summary><p>Some streaming sites protect their video (DRM or cross-site video), so the frame can't be read directly. Sidepocket then captures the visible area cropped to the player instead. YouTube and most HTML5 players give a clean frame.</p></details>
+
+<h2>Backup, privacy and security</h2>
+<details><summary>Is my data synced to the cloud?</summary><p>No. Everything is stored and encrypted on this computer only. To move to another computer, use Dashboard → Backup &amp; data → Back up now, then Import on the other side.</p></details>
+<details><summary>I forgot my passcode</summary><p>Use your recovery key on the lock screen. Without the passcode or the recovery key no one, including us, can decrypt the data. That is what keeps it private.</p></details>
+<details><summary>Will uninstalling delete my data?</summary><p>Yes. Chrome removes the extension's local data when it is uninstalled. Make a backup first.</p></details>
+<details><summary>I used ClickIT. Where did my items go?</summary><p>They were moved into Spaces automatically on update. A raw copy of your 1.x data is kept and can be downloaded from Dashboard → Backup &amp; data.</p></details>
+<p class="muted">Read the full <a href="privacy.html">privacy policy</a>.</p>
+</main>
+<footer><span>Sidepocket. Formerly ClickIT. 100% local, no account.</span><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="https://github.com/Deven19/sidepocket/issues">Report an issue</a></footer>
+</body>
+</html>

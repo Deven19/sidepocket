@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sidepocket privacy policy</title>
+<meta name="description" content="Sidepocket privacy policy: everything stays on your device, encrypted. No account, no server, no tracking, no data collection.">
+<meta property="og:title" content="Sidepocket privacy policy">
+<meta property="og:description" content="Sidepocket privacy policy: everything stays on your device, encrypted. No account, no server, no tracking, no data collection.">
+<meta property="og:image" content="https://deven19.github.io/sidepocket/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="index.html"><img src="logo.svg" alt="">Sidepocket</a><nav><a href="index.html">Home</a><a href="support.html">Support</a><a href="privacy.html" aria-current="page">Privacy</a></nav></header>
+<main>
+<h1>Sidepocket privacy policy</h1>
+<p><em>Last updated: 5 December 2026. Applies to Sidepocket 2.0 and later (formerly ClickIT).</em></p>
+<p><strong>Short version:</strong> Sidepocket keeps everything on your computer, encrypted. It has no account and no server, and it collects nothing. It can't send your data anywhere.</p>
+<h2>What Sidepocket stores, and where</h2>
+<ul><li>
+<strong>Your content stays in your browser.</strong> Clips, notes, links, templates, screenshots, Spaces, folders and tags are kept in your Chrome profile (IndexedDB) on this device.
+</li><li>
+<strong>It is encrypted before it is stored,</strong> with AES-256-GCM. The key never leaves the device.
+<ul><li>
+<strong>With a passcode:</strong> the key is wrapped with it (PBKDF2, 600,000 rounds).
+</li><li>
+<strong>Without a passcode:</strong> the key is a non-extractable browser key.
+</li></ul>
+</li><li>
+<strong>Settings</strong> are kept in <code>chrome.storage.local</code>. These are the theme, auto-lock, AI-context options, which sites have slash insert and their trigger, and the date of your last backup.
+</li><li>
+<strong>Chrome sync</strong> carries one flag: whether you keep Pro features free for good, with the version and date it was granted. It never carries your content.
+</li><li>
+<strong>ClickIT 1.0 data</strong> stays where 1.0 kept it after the update, as a backup you can download from Dashboard → Backup &amp; data.
+</li></ul>
+<h2>What Sidepocket reads</h2>
+<ul><li>
+<strong>A page you act on.</strong> It reads a page only when you act: a keyboard shortcut, right-click, or a panel button such as Save this tab or a capture. Then it reads only what that action needs: the selection, the page's title and address, or a screenshot.
+</li><li>
+<strong>Slash insert.</strong> On sites you turn on for slash insert, a small script watches for you to type the trigger (<code>/</code> or <code>;</code>) in a text box. It never runs in password or payment-card fields.
+</li><li>
+<strong>Optional permissions,</strong> requested only when you turn on the feature, with an explanation first:
+<ul><li>
+<strong>Tabs:</strong> read tab titles and addresses when you click Save this tab or Save all tabs.
+</li><li>
+<strong>Tab groups:</strong> name the groups that Open all creates.
+</li><li>
+<strong>All sites:</strong> capture from the panel.
+</li><li>
+<strong>A single site:</strong> slash insert there.
+</li><li>
+Turning a feature off gives the permission back.
+</li></ul>
+</li></ul>
+<h2>What Sidepocket sends</h2>
+<ul><li>
+<strong>Nothing.</strong> The extension has no network code, and its content security policy (<code>connect-src 'none'</code>) stops its pages from connecting anywhere.
+</li><li>
+<strong>No tracking.</strong> There is no analytics, no telemetry, no crash reporting and no advertising.
+</li><li>
+<strong>You decide what leaves.</strong> Data leaves the device only as a file you choose to export, or as text you copy.
+</li></ul>
+<h2>Your control</h2>
+<ul><li>
+<strong>Export</strong> everything, or a part, as JSON (optionally password-protected), Markdown or CSV.
+</li><li>
+<strong>Erase all data</strong> from Dashboard → Backup &amp; data, or uninstall the extension. Uninstalling removes Sidepocket's local data from Chrome.
+</li><li>
+Sidepocket has no copy of your data, so it can't recover a forgotten passcode. Your recovery key can.
+</li></ul>
+<h2>Contact</h2>
+<p>Questions or problems: see the <a href="support.html">support page</a>, or open an issue at <a href="https://github.com/Deven19/sidepocket/issues">github.com/Deven19/sidepocket/issues</a>. Changes to this policy are listed in the release notes and dated above.</p>
+</main>
+<footer><span>Sidepocket. Formerly ClickIT. 100% local, no account.</span><a href="support.html">Support</a><a href="privacy.html">Privacy policy</a><a href="https://github.com/Deven19/sidepocket/issues">Report an issue</a></footer>
+</body>
+</html>

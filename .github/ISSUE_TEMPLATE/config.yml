@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Help and FAQ
+    url: https://deven19.github.io/sidepocket/support.html
+    about: Answers to common questions (shortcuts, slash insert, backup, passcode).
+  - name: Privacy policy
+    url: https://deven19.github.io/sidepocket/privacy.html
+    about: What Sidepocket stores, reads and sends (nothing).

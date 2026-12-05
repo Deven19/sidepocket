@@ -1,0 +1,26 @@
+name: Bug report
+description: Something in Sidepocket doesn't work as expected.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Issues are public. Never paste your saved content, passcode, recovery key or personal details."
+  - type: input
+    id: version
+    attributes: { label: Sidepocket version, description: "Dashboard → Plan & about", placeholder: "2.0.0" }
+    validations: { required: true }
+  - type: input
+    id: chrome
+    attributes: { label: Chrome version and OS, description: "From chrome://version", placeholder: "Chrome 131, macOS 15" }
+    validations: { required: true }
+  - type: textarea
+    id: steps
+    attributes: { label: Steps to reproduce, placeholder: "1. Open …\n2. Press Alt+S …" }
+    validations: { required: true }
+  - type: textarea
+    id: expected
+    attributes: { label: What you expected, and what happened instead }
+    validations: { required: true }
+  - type: input
+    id: site
+    attributes: { label: Website (if a capture or slash insert is involved), placeholder: "example.com" }

@@ -1,0 +1,27 @@
+@font-face { font-family: Geist; src: url(geist-latin.woff2) format('woff2'); font-weight: 100 900; font-display: swap; }
+:root { --bg: #0b0c14; --surface: #12142a; --line: #272b52; --text: #eceefe; --muted: #9a9ec4; --accent: #8b6cff; --cyan: #22d3ee; }
+* { box-sizing: border-box; }
+body { margin: 0; font: 16px/1.65 Geist, system-ui, -apple-system, Segoe UI, sans-serif; color: var(--text); background: radial-gradient(900px 500px at 85% -10%, rgba(139,108,255,.28), transparent 60%), var(--bg); background-attachment: fixed; }
+a { color: #b3a2ff; } a:hover { color: var(--cyan); }
+header { max-width: 920px; margin: 0 auto; padding: 22px 24px; display: flex; align-items: center; gap: 12px; }
+header a.brand { display: flex; align-items: center; gap: 10px; color: var(--text); text-decoration: none; font-weight: 650; font-size: 18px; }
+header img { width: 32px; height: 32px; border-radius: 8px; }
+nav { margin-left: auto; display: flex; gap: 18px; font-size: 15px; } nav a { color: var(--muted); text-decoration: none; } nav a[aria-current] { color: var(--text); }
+main { max-width: 920px; margin: 0 auto; padding: 8px 24px 64px; }
+h1 { font-size: clamp(32px, 5vw, 48px); line-height: 1.1; letter-spacing: -.03em; margin: 28px 0 12px; }
+h2 { font-size: 22px; letter-spacing: -.01em; margin: 40px 0 8px; } h3 { font-size: 17px; margin: 24px 0 4px; }
+.lead { font-size: 19px; color: #c9ccf0; max-width: 680px; }
+.grad { background: linear-gradient(90deg, #a48bff, #6aa8ff 55%, #22d3ee); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.muted { color: var(--muted); }
+.btn { display: inline-block; padding: 11px 20px; border-radius: 12px; font-weight: 600; text-decoration: none; color: #fff; background: linear-gradient(90deg, #8b6cff, #22d3ee); }
+.btn.ghost { background: var(--surface); border: 1px solid var(--line); color: var(--text); }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 20px 22px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; margin-top: 18px; }
+.grid .card h3 { margin-top: 0; }
+img.hero { width: 100%; border-radius: 14px; border: 1px solid var(--line); margin-top: 32px; }
+details { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 12px 18px; margin: 10px 0; }
+summary { cursor: pointer; font-weight: 600; } details[open] summary { margin-bottom: 6px; }
+kbd { font: 13px ui-monospace, monospace; background: #1a1d3a; border: 1px solid var(--line); border-radius: 6px; padding: 1px 6px; }
+code { font: 14px ui-monospace, monospace; background: #1a1d3a; border-radius: 5px; padding: 1px 5px; }
+footer { max-width: 920px; margin: 0 auto; padding: 24px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; display: flex; gap: 18px; flex-wrap: wrap; }
+footer a { color: var(--muted); }
