@@ -23,7 +23,7 @@
 <main>
 <div class="page"><div class="wrap narrow">
 <h1>Sidepocket privacy policy</h1>
-<p><em>Last updated: 5 December 2026. Applies to Sidepocket 2.0 and later (formerly ClickIT).</em></p>
+<p><em>Last updated: 6 December 2026. Applies to Sidepocket 2.0 and later (formerly ClickIT).</em></p>
 <p><strong>Short version:</strong> Sidepocket keeps everything on your computer, encrypted. It has no account and no server, and it collects nothing. It can't send your data anywhere.</p>
 <h2>What Sidepocket stores, and where</h2>
 <ul><li>
@@ -31,12 +31,12 @@
 </li><li>
 <strong>It is encrypted before it is stored,</strong> with AES-256-GCM. The key never leaves the device.
 <ul><li>
-<strong>With a passcode:</strong> the key is wrapped with it (PBKDF2, 600,000 rounds).
+<strong>With a passcode:</strong> the key is wrapped with it (PBKDF2, 600,000 rounds). After you unlock, a copy of the key is kept in Chrome's session memory (<code>chrome.storage.session</code>), so reopening Sidepocket doesn't ask again. It is never written to disk, web pages can't read it, and it is erased when you lock, when Chrome closes, and (with auto-lock on) after the idle time you chose or when your screen locks.
 </li><li>
 <strong>Without a passcode:</strong> the key is a non-extractable browser key.
 </li></ul>
 </li><li>
-<strong>Settings</strong> are kept in <code>chrome.storage.local</code>. These are the theme, auto-lock, AI-context options, which sites have slash insert and their trigger, and the date of your last backup.
+<strong>Settings</strong> are kept in <code>chrome.storage.local</code>. These are the theme, auto-lock, where Sidepocket opens (side panel, popup or window), AI-context options, the password generator's options, which sites have slash insert and their trigger, how far you got in the intro, and the date of your last backup.
 </li><li>
 <strong>Chrome sync</strong> carries one flag: whether you keep Pro features free for good, with the version and date it was granted. It never carries your content.
 </li><li>
@@ -47,6 +47,8 @@
 <strong>Form-fill profiles,</strong> Batch Runner rows and the fields remembered per site. They are encrypted like your other content.
 </li><li>
 <strong>Text read from screenshots.</strong> It is stored in the card, encrypted.
+</li><li>
+<strong>Password generator options,</strong> such as length and which characters to use. The passwords it makes are never stored, never typed into a page and never sent; they exist only until you copy them.
 </li></ul>
 </li></ul>
 <h2>What Sidepocket reads</h2>
@@ -77,6 +79,8 @@ Turning a feature off gives the permission back.
 <strong>Nothing.</strong> The extension has no network code, and its content security policy (<code>connect-src 'none'</code>) stops its pages from connecting anywhere.
 </li><li>
 <strong>No tracking.</strong> There is no analytics, no telemetry, no crash reporting and no advertising.
+</li><li>
+<strong>The store page is Google's.</strong> Visits to Sidepocket's page on the Chrome Web Store may be measured by Google Analytics. That measures the store page only, under Google's privacy policy; the extension itself never reports anything.
 </li><li>
 <strong>You decide what leaves.</strong> Data leaves the device only as a file you choose to export, or as text you copy.
 </li></ul>
